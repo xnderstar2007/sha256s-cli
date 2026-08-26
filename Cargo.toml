@@ -1,0 +1,9 @@
+[package]
+name = "sha256s-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["Filip Bergstrom"]
+description = "Streaming SHA-256 for files and standard input"
+license = "MIT"
+
+[dependencies]
